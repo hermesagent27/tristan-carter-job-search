@@ -1,0 +1,36 @@
+[
+  {
+    "id": "jobspresso-61da53649a07",
+    "title": "Software Engineering Intern",
+    "company": "Unknown",
+    "location": "Remote",
+    "is_remote": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_text": null,
+    "description": "About Us Our leading SaaS-based Global Employment Platform enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, were dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere. Our diverse, remote-first teams are essential to our success. We empower our The post Software Engineering Intern appeared first on Jobspresso .",
+    "description_short": "About Us Our leading SaaS-based Global Employment Platform enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, were dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere. Our diverse, remote-first teams are essential to our success. We empower our The post Softwa",
+    "url": "https://jobspresso.co/job/software-engineering-intern-g-p/",
+    "source": "Jobspresso",
+    "source_id": null,
+    "date_posted": "Mon, 30 Nov 2026 05:16:09 +0000",
+    "date_scraped": "2026-11-30",
+    "tags": [
+      "remote",
+      "typescript"
+    ],
+    "required_skills": [],
+    "experience_level": "any",
+    "role_type": "devops",
+    "employment_type": "full-time",
+    "flags": {
+      "has_drug_test": false,
+      "is_senior": false,
+      "is_hidden": false,
+      "is_duplicate": false,
+      "match_score": 0
+    },
+    "status": "new",
+    "application_id": null
+  }
+]
